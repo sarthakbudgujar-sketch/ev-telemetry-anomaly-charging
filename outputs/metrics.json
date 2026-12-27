@@ -1,0 +1,62 @@
+{
+  "anomaly_detection": {
+    "total_readings": 12000,
+    "true_faults": 300,
+    "fault_rate_pct": 2.5,
+    "zscore": {
+      "alerts": 313,
+      "precision": 0.9489,
+      "recall": 0.99,
+      "f1": 0.969
+    },
+    "isolation_forest": {
+      "alerts": 300,
+      "precision": 0.84,
+      "recall": 0.84,
+      "f1": 0.84
+    }
+  },
+  "charging_clustering": {
+    "sessions": 900,
+    "optimal_k": 3,
+    "best_silhouette": 0.566,
+    "silhouette_by_k": {
+      "2": 0.5397,
+      "3": 0.566,
+      "4": 0.4508,
+      "5": 0.3373
+    },
+    "profiles": [
+      {
+        "cluster": 1,
+        "sessions": 300,
+        "avg_c_rate": 0.39,
+        "avg_start_soc": 18.11,
+        "avg_duration_min": 310.74,
+        "avg_peak_kw": 5.02,
+        "total_kwh": 2131.34,
+        "charging_profile": "Slow Depot Chargers"
+      },
+      {
+        "cluster": 2,
+        "sessions": 300,
+        "avg_c_rate": 0.95,
+        "avg_start_soc": 14.34,
+        "avg_duration_min": 77.02,
+        "avg_peak_kw": 12.15,
+        "total_kwh": 2937.9,
+        "charging_profile": "Heavy-Load Top-Up"
+      },
+      {
+        "cluster": 0,
+        "sessions": 300,
+        "avg_c_rate": 1.33,
+        "avg_start_soc": 32.2,
+        "avg_duration_min": 43.39,
+        "avg_peak_kw": 17.03,
+        "total_kwh": 1899.47,
+        "charging_profile": "Mid-Day Fast Chargers"
+      }
+    ]
+  }
+}
